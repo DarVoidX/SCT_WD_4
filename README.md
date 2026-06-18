@@ -5,6 +5,14 @@
 
 A modern To-Do Web Application built using HTML, CSS, and JavaScript.
 
+## Live Demo
+
+[View Live Demo](https://darvoidx.github.io/SCT_WD_4/)
+
+## Demo Screenshot
+
+![TaskFlow Pro](task4.png)
+
 ## Features
 
 - Add Tasks
@@ -27,11 +35,3 @@ A modern To-Do Web Application built using HTML, CSS, and JavaScript.
 ## Author
 
 Darshan Naidu
-
-## Demo Screenshot
-
-![TaskFlow Pro](task4.png)
-
-## Live Demo
-
-[View Live Demo](https://darvoidx.github.io/SCT_WD_4/)
